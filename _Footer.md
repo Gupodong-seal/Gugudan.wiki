@@ -86,6 +86,34 @@ int 라는 변수를 사용해봤고 char, double, string 등 다른 변수들�
 
 반복문 while, for문을 이용해보았고 조건문if를 이용하여 2~9단만 출력하고 이외의 숫자는 "값을 잘못 입력했습니다"라고 출력합니다.
 
+## 배열을 활용해 구구단, 이중 for문
+
+```
+		int[] result = new int[9];
+		for(int i=0; i <= result.length; i++) {
+			result[i] =  2  * (i + 1);      // 계산 결과를 배열에 저장   
+		}
+	
+		for(int i=0; i <result.length; i++) {
+			System.out.println(result[i]);  // 계산 결과를 화면에 출력
+```
+배열을 활용해 2단을 구현한 것입니다.
+
+* 추가 문제 요구사항 (이중 폴문을 통해 2~9단 구구단 구현)
+```
+			int[] result = new int[9];
+				for(int j = 2; j < 10; j++) {
+					System.out.println(j+"단");
+1)				for(int i=0; i < result.length; i++) {
+						result[i] = j * (i + 1);
+					}
+					for(int i=0; i <result.length; i++) {
+						System.out.println(result[i]);
+```
+처음에 이중for문 코딩 후에 이게 왜 안되지? 하면서 검색 후 정답과 비교해보았더니
+"1)"  for(int i=0; i < result.length; i++) { 이어야하는데 for(int i=0; i <= result.length; i++) {
+으로 조건식에 "i <="으로 입력한게 화근이었습니다. 부등호를 고치고 정상 출력되는 것을 확인했습니다.
+
 
 
 
