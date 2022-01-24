@@ -1,3 +1,43 @@
+## 단축키 이용해보기
+* 단축키를 이용하면 보다 빠르고 덜 귀찮게 코드를 복사하거나 변경 가능합니다.
+```
+
+public class Gugudan { 
+	public static void main(String[] args) {
+		// 2단
+		
+		System.out.println("2단");
+		System.out.println(2 * 1);
+		System.out.println(2 * 2);
+		System.out.println(2 * 3);
+		System.out.println(2 * 4);
+		System.out.println(2 * 5);
+		System.out.println(2 * 6);
+		System.out.println(2 * 7);
+		System.out.println(2 * 8);
+		System.out.println(2 * 9);
+
+		// 3단
+		System.out.println("3단");
+		System.out.println(3 * 1);
+		System.out.println(3 * 2);
+		System.out.println(3 * 3);
+		System.out.println(3 * 4);
+		System.out.println(3 * 5);
+		System.out.println(3 * 6);
+		System.out.println(3 * 7);
+		System.out.println(3 * 8);
+		System.out.println(3 * 9);
+		
+		
+	}
+}
+```
+
+2,3단을 적으면서 영타연습과 단축키
+ctrl + Alt + 위/아래 방향키(한줄복사), Alt + 위/아래 방향키(한줄코드 이동)을 배웠습니다.
+
+
 ## 입력과, 변수
 
 * 입력하여 구구단 단수를 정하는것과 변수에 대해 배우기
