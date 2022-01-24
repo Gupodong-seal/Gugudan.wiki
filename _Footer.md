@@ -114,6 +114,34 @@ int 라는 변수를 사용해봤고 char, double, string 등 다른 변수들�
 "1)"  for(int i=0; i < result.length; i++) { 이어야하는데 for(int i=0; i <= result.length; i++) {
 으로 조건식에 "i <="으로 입력한게 화근이었습니다. 부등호를 고치고 정상 출력되는 것을 확인했습니다.
 
+## 메소드를 이용해 복잡한 코드 간단하게 만들기
+```
+
+public class Gugudan { 
+	public static int[] calculate(int times) {
+		int[] result = new int[9];
+		for(int i=0; i < result.length; i++) {
+			result[i] =  times  * (i + 1);
+		}
+		return result;
+	}
+
+	public static void print(int[] result) {
+		for(int i=0; i <result.length; i++) {
+			System.out.println(result[i]);
+	}
+}
+	public static void main(String[] args) {
+		for(int i =2; i < 10; i++) {
+			int[] result = calculate(i);
+			print(result);
+		}
+	}
+}
+```
+메소드와 for문을 통해 복잡했던 코드를 아주 간단하게 적을 수 있었습니다. 효율적으로 그리고 가시성 좋게 코딩하기에 매우 중요한 부분이니 좀 더 반복숙달 하여야겠습니다.
+
+
 
 
 
