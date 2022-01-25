@@ -141,7 +141,60 @@ public class Gugudan {
 ```
 메소드와 for문을 통해 복잡했던 코드를 아주 간단하게 적을 수 있었습니다. 효율적으로 그리고 가시성 좋게 코딩하기에 매우 중요한 부분이니 좀 더 반복숙달 하여야겠습니다.
 
+## 구구단 파이널 미션
 
+* 첫번째 미션 : 
+  * 사용자가 입력한 값에 따라 크기가 다른 구구단을 계산해 출력한다.
+  * 예를 들어 사용자가 8을 입력하면 팔팔단, 19를 입력하면 십구십구단(2 * 1에서 19 * 19)을 계산해 출력한다.
+  * 이 요구사항은 앞의 실습을 소화했으면 구현할 수 있기 때문에 생략한다.
+```
+import java.util.Scanner;
 
+public class final_mission {
+	 public static void main(String[] args) {
+		 System.out.println("출력하고 싶은 단은?");
+		 Scanner scanner = new Scanner(System.in);
+		 	int j = scanner.nextInt();
+		 	
+		 	int[] result = new int[j];
+			for(int i=0; i < result.length; i++) {
+				result[i] =  j  * (i + 1);      // 계산 결과를 배열에 저장   
+			}
+		
+			for(int i=0; i <result.length; i++) {
+				System.out.println(result[i]);  // 계산 결과를 화면에 출력
+		 }
+	}
+}
+
+```
+* 두번째미션 :
+  * 사용자가 입력한 값에 따라 크기가 다른 구구단을 계산해 출력한다.
+  * 예를 들어 사용자가 "8,7"과 같은 문자열을 입력하면 팔칠단을 구현한다. 팔칠단은 2 * 1 ... 2 * 7, 3 * 1 ..., 8 * 1 ... 8 * 7 까지 구현하는 것을 의미한다.
+```
+import java.util.Scanner;
+
+public class final_mission {
+	 public static void main(String[] args) {
+		 System.out.println("출력하고 싶은 단은?");
+		 Scanner scanner = new Scanner(System.in);
+		 	String inputValue = scanner.nextLine();
+		 	String[] splitedValue = inputValue.split(",");
+		 	int first = Integer.parseInt(splitedValue[0]);
+		 	int second = Integer.parseInt(splitedValue[1]);
+		 	
+		 	int[] result = new int[second];
+		 			for(second=0; second < result.length; second++) {
+		 				result[second] = first * (second + 1);
+		 			}
+		 	for(second=0; second < result.length; second++) {
+		 		System.out.println(result[second]);
+		 }
+	}
+}
+
+```
+아직 명확하게 내 생각을 코딩으로 구현하지 못하지만 다음 달력미션과 코드100제 등 반복적으로 코딩을 연습하면 
+내가 생각하는 모습들을 코딩으로 구현하는 시점이 오면 좋겠다.
 
 
